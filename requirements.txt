@@ -1,0 +1,6 @@
+django==3.2.23
+requests==2.32.3
+polyline==2.0.3
+haversine==2.9.0
+staticmap==0.5.7
+Pillow==10.4.0

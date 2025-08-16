@@ -1,0 +1,130 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:09:17
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+Bad Request: /api/optimize-fuel
+[12/Aug/2025 13:09:43] "POST /api/optimize-fuel HTTP/1.1" 400 25
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/utils/optimize.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:10:21
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/utils/geocode.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:11:26
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/utils/route.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:11:44
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:11:48
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+[12/Aug/2025 13:11:57] "POST /api/optimize-fuel HTTP/1.1" 200 22157
+[12/Aug/2025 13:12:05] "POST /api/optimize-fuel HTTP/1.1" 200 22087
+/home/abdullah/Desktop/Spotterai/spotterapi/spotterapi/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:12:17
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+Not Found: /
+[12/Aug/2025 13:17:39] "GET / HTTP/1.1" 404 2293
+[12/Aug/2025 13:18:18] "POST /api/optimize-fuel HTTP/1.1" 200 22087
+[12/Aug/2025 13:19:23] "POST /api/optimize-fuel HTTP/1.1" 200 22157
+[12/Aug/2025 13:19:41] "POST /api/optimize-fuel HTTP/1.1" 200 15034
+[12/Aug/2025 13:20:29] "POST /api/optimize-fuel HTTP/1.1" 200 15034
+[12/Aug/2025 13:20:41] "GET /media/maps/route_map.png HTTP/1.1" 200 176489
+Not Found: /favicon.ico
+[12/Aug/2025 13:20:42] "GET /favicon.ico HTTP/1.1" 404 2344
+/home/abdullah/Desktop/Spotterai/spotterapi/spotterapi/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:26:11
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+[12/Aug/2025 13:30:23] "POST /api/optimize-fuel HTTP/1.1" 200 14990
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:31:03
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:31:35
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/spotterapi/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:39:12
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/utils/maprender.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:39:14
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/spotterapi/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:39:20
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+/home/abdullah/Desktop/Spotterai/spotterapi/routing/utils/route.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+August 12, 2025 - 13:39:22
+Django version 3.2.23, using settings 'spotterapi.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
